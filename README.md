@@ -100,6 +100,8 @@ I enjoy working across both the frontend and backend to build useful, straightfo
 
 ## 🛠️ Projects
 
+- 🤖 **[AMR Fleet Simulator](https://github.com/SwiftByte6/AMR-Fleet-Simulator---Decentralized-Warehouse-Control)** — 2D/3D autonomous mobile robot (AMR) warehouse simulator with decentralized task bidding via ESP-NOW and A* pathfinding for collision avoidance *(TypeScript)*.
+- ⚔️ **[P.E.E.K.A](https://github.com/SwiftByte6/P.E.E.K.A)** — 100% offline local voice agent built to run independently without cloud APIs *(Python)*.
 - 🔧 **[MyTimeTable+](https://github.com/SwiftByte6/MyTimeTablePlus)** — Class scheduler with clash detection and an SQL backend.
 - 🏠 **HostelPe** — Hostel discovery platform for students to find and compare hostels by location, amenities, and reviews *(Next.js, Tailwind CSS, Supabase, MySQL)*.
 - 🛍️ **Favee.shop** — Women's e-commerce platform for curated fashion, beauty, and lifestyle products *(Next.js, Tailwind CSS, Supabase, Razorpay)*.
