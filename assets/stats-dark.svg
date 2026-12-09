@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 236" width="880" height="236" role="img" aria-label="GitHub telemetry and language distribution for SwiftByte6">
+  <defs>
+    <linearGradient id="bg-dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0A0E14" />
+      <stop offset="100%" stop-color="#0F1724" />
+    </linearGradient>
+    <clipPath id="lang-clip-dark">
+      <rect x="466" y="76" width="378" height="8" rx="4" />
+    </clipPath>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="879" height="235" rx="6" fill="url(#bg-dark)" stroke="#1E293B" />
+  <line x1="440" y1="24" x2="440" y2="212" stroke="#162032" stroke-width="1" />
+
+  <!-- Left Panel: GitHub Telemetry -->
+  <text x="36" y="38" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.4" fill="#64748B">01 // GITHUB TELEMETRY</text>
+  <text x="412" y="38" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#64748B">12M WINDOW</text>
+
+  <text x="36" y="78" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="-0.8" fill="#F1F5F9">515</text>
+  <text x="36" y="96" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#94A3B8">Contributions</text>
+
+  <text x="164" y="78" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="-0.8" fill="#F1F5F9">138</text>
+  <text x="164" y="96" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#94A3B8">Active Days</text>
+
+  <text x="276" y="78" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="-0.8" fill="#60A5FA">23d</text>
+  <text x="276" y="96" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#94A3B8">Max Streak</text>
+
+  <text x="368" y="78" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="-0.8" fill="#F1F5F9">56</text>
+  <text x="368" y="96" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#94A3B8">Repos</text>
+
+  <line x1="36" y1="118" x2="412" y2="118" stroke="#162032" stroke-width="1" />
+  <text x="36" y="138" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.1" fill="#64748B">MONTHLY CADENCE</text>
+  <text x="412" y="138" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#94A3B8">CURRENT STREAK: 2d</text>
+
+  <rect x="36" y="179" width="22" height="21" rx="2" fill="#3B82F6" opacity="0.95" /><text x="47.0" y="215" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#64748B">J</text><rect x="67" y="177" width="22" height="23" rx="2" fill="#3B82F6" opacity="0.95" /><text x="78.0" y="215" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#64748B">F</text><rect x="98" y="160" width="22" height="40" rx="2" fill="#60A5FA" opacity="0.95" /><text x="109.0" y="215" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#64748B">M</text><rect x="129" y="174" width="22" height="26" rx="2" fill="#3B82F6" opacity="0.95" /><text x="140.0" y="215" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#64748B">A</text><rect x="160" y="184" width="22" height="16" rx="2" fill="#3B82F6" opacity="0.95" /><text x="171.0" y="215" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#64748B">M</text><rect x="191" y="184" width="22" height="16" rx="2" fill="#3B82F6" opacity="0.95" /><text x="202.0" y="215" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#64748B">J</text><rect x="222" y="187" width="22" height="13" rx="2" fill="#3B82F6" opacity="0.95" /><text x="233.0" y="215" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#64748B">J</text><rect x="253" y="186" width="22" height="14" rx="2" fill="#3B82F6" opacity="0.95" /><text x="264.0" y="215" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#64748B">A</text><rect x="284" y="181" width="22" height="19" rx="2" fill="#3B82F6" opacity="0.95" /><text x="295.0" y="215" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#64748B">S</text><rect x="315" y="189" width="22" height="11" rx="2" fill="#3B82F6" opacity="0.95" /><text x="326.0" y="215" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#64748B">O</text><rect x="346" y="194" width="22" height="6" rx="2" fill="#3B82F6" opacity="0.95" /><text x="357.0" y="215" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#64748B">N</text><rect x="377" y="193" width="22" height="7" rx="2" fill="#3B82F6" opacity="0.95" /><text x="388.0" y="215" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#64748B">D</text>
+
+  <!-- Right Panel: Language Distribution -->
+  <text x="466" y="38" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.4" fill="#64748B">02 // LANGUAGE DISTRIBUTION</text>
+  <text x="844" y="38" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#64748B">SOURCE BYTES</text>
+
+  <rect x="466" y="76" width="378" height="8" rx="4" fill="#161E2C" />
+  <g clip-path="url(#lang-clip-dark)">
+    <rect x="466.0" y="76" width="116.0" height="8" fill="#60A5FA" /><rect x="582.0" y="76" width="107.4" height="8" fill="#3B82F6" /><rect x="689.4" y="76" width="89.2" height="8" fill="#2563EB" /><rect x="778.6" y="76" width="26.1" height="8" fill="#4E6A8E" /><rect x="804.7" y="76" width="19.7" height="8" fill="#334155" /><rect x="824.3" y="76" width="19.7" height="8" fill="#1E293B" />
+  </g>
+
+  <circle cx="470" cy="110" r="3.5" fill="#60A5FA" /><text x="481" y="114" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#F1F5F9">TypeScript</text><text x="640" y="114" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#94A3B8">30.7%</text><circle cx="665" cy="110" r="3.5" fill="#3B82F6" /><text x="676" y="114" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#F1F5F9">JavaScript</text><text x="835" y="114" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#94A3B8">28.4%</text><circle cx="470" cy="142" r="3.5" fill="#2563EB" /><text x="481" y="146" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#F1F5F9">Swift</text><text x="640" y="146" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#94A3B8">23.6%</text><circle cx="665" cy="142" r="3.5" fill="#4E6A8E" /><text x="676" y="146" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#F1F5F9">Kotlin</text><text x="835" y="146" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#94A3B8">6.9%</text><circle cx="470" cy="174" r="3.5" fill="#334155" /><text x="481" y="178" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#F1F5F9">Python</text><text x="640" y="178" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#94A3B8">5.2%</text><circle cx="665" cy="174" r="3.5" fill="#1E293B" /><text x="676" y="178" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#F1F5F9">Other</text><text x="835" y="178" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#94A3B8">5.2%</text>
+
+  <line x1="466" y1="198" x2="844" y2="198" stroke="#162032" stroke-width="1" />
+  <text x="466" y="216" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#64748B">SOURCE: GITHUB PUBLIC API &amp; CALENDAR</text>
+  <text x="844" y="216" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#64748B">SYNC 2026-12-09</text>
+</svg>
