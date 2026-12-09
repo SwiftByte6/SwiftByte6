@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./Attack%20On%20Titan%20Titans%20GIF.gif" width="100%" alt="Attack on Titan" />
+  <img src="./Attack%20On%20Titan%20Titans%20GIF.gif" width="500" alt="Attack on Titan" />
 </div>
 
 # Rohit Soneji
